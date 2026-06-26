@@ -1,0 +1,205 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f4f7fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: #0f172a;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .15);
+}
+
+header h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 30px;
+    font-size: 17px;
+    font-weight: 500;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Common Section */
+
+.me,
+.skills,
+.proj,
+.contact {
+    width: 80%;
+    margin: 60px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
+    transition: .3s;
+}
+
+.me:hover,
+.skills:hover,
+.proj:hover,
+.contact:hover {
+    transform: translateY(-8px);
+}
+
+/* Section Headings */
+
+.me h1,
+.skills h1,
+.proj h1,
+.contact h1 {
+    color: #0f172a;
+    margin-bottom: 25px;
+    font-size: 34px;
+    position: relative;
+}
+
+.me h1::after,
+.skills h1::after,
+.proj h1::after,
+.contact h1::after {
+    content: "";
+    width: 70px;
+    height: 4px;
+    background: #38bdf8;
+    display: block;
+    margin-top: 8px;
+    border-radius: 10px;
+}
+
+/* About */
+
+.me p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* Skills */
+
+.skills h3 {
+    display: inline-block;
+    background: #0f172a;
+    color: white;
+    padding: 12px 30px;
+    margin: 12px;
+    border-radius: 30px;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.skills h3:hover {
+    background: #38bdf8;
+    transform: scale(1.08);
+}
+
+/* Projects */
+
+.sub_proj {
+    background: #f8fafc;
+    border-left: 6px solid #38bdf8;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.sub_proj:hover {
+    transform: translateX(8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, .08);
+}
+
+.sub_proj h2 {
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.sub_proj p {
+    color: #555;
+}
+
+/* Contact */
+
+.contact p {
+    font-size: 18px;
+}
+
+/* Footer */
+
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+footer h1 {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Responsive */
+
+@media(max-width:768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        margin: 10px;
+        display: inline-block;
+    }
+
+    .me,
+    .skills,
+    .proj,
+    .contact {
+        width: 92%;
+        padding: 25px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    .me h1,
+    .skills h1,
+    .proj h1,
+    .contact h1 {
+        font-size: 28px;
+    }
+}
